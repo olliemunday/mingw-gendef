@@ -1,0 +1,5 @@
+src/gendef-fsredir.o: \
+  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/SDKSettings.json \
+  src/fsredir.c src/fsredir.h
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/SDKSettings.json:
+src/fsredir.h:
